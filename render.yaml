@@ -2,7 +2,6 @@ services:
   - type: web
     name: campus-lost-found-api
     runtime: docker
-    rootDir: backend
     plan: free
     envVars:
       - key: SUPABASE_URL
